@@ -1,6 +1,3 @@
-[Serverless Banking Architecture.drawio](https://github.com/user-attachments/files/35713704/Serverless.Banking.Architecture.drawio)
-# AWS Serverless Banking Architecture
-
 ## Project Overview
 Designed a secure, scalable, and cost-efficient serverless banking application for approximately 500 customers.
 
