@@ -1,3 +1,4 @@
+[Serverless Banking Architecture.drawio](https://github.com/user-attachments/files/35713704/Serverless.Banking.Architecture.drawio)
 # AWS Serverless Banking Architecture
 
 ## Project Overview
@@ -32,3 +33,6 @@ Implement and test the application, configure database recovery, add AWS WAF, an
 
 ## Conclusion
 This proposed architecture provides a secure, scalable, and cost-efficient foundation for a serverless banking application.
+
+<img width="2287" height="1149" alt="Serverless Banking Architecture drawioscreenshot" src="https://github.com/user-attachments/assets/c4edfbce-0bd4-408a-8376-852d0ea9fc47" />
+
